@@ -13,9 +13,9 @@
     "fuzzaldrin": "^2.1.0",
     "fuzzaldrin-plus": "^0.1.0",
     "grim": "^1.4.0",
-    "minimatch": "^2.0.1",
+    "minimatch": "^11.0.23",
     "selector-kit": "^0.1",
-    "semver": "^4.3.3",
+    "semver": "^7.8.6",
     "stable": "^0.1.5",
     "underscore-plus": "^1.6.6"
   },
